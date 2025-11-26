@@ -1,0 +1,37 @@
+[
+  {
+    "id": "tpl_fire_incidents",
+    "name": "Fire Incidents",
+    "query_string": "fire incident OR blaze OR smoke reported at {address}",
+    "engine_filters": {
+      "type": "news",
+      "date_range": "past_year"
+    },
+    "is_active": true,
+    "prompt_instruction": "Look for official reports or news articles about fires, smoke, or explosions at the specified address.",
+    "last_modified": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "tpl_structural_issues",
+    "name": "Structural & Building Issues",
+    "query_string": "structural issue OR building code violation OR unsafe building at {address}",
+    "engine_filters": {
+      "type": "web"
+    },
+    "is_active": true,
+    "prompt_instruction": "Identify mentions of structural problems, building integrity, code violations, or official declarations of the building being unsafe.",
+    "last_modified": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "tpl_local_reviews",
+    "name": "Local Business Reviews",
+    "query_string": "reviews for business at {address}",
+    "engine_filters": {
+      "type": "web"
+    },
+    "is_active": false,
+    "prompt_instruction": "Check for negative business reviews that might indicate operational risks, but this is a low-priority search.",
+    "last_modified": "2024-01-01T00:00:00Z"
+  }
+]
+
